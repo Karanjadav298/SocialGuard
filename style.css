@@ -2027,4 +2027,149 @@ input:focus-visible {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
+
+}
+
+/* Readability scale */
+body { font-size: 16.5px; }
+
+.primary-navigation a,
+.button,
+.button-primary,
+.button-secondary,
+.submit-button,
+.picture-submit { font-size: 16px; }
+
+.brand-name { font-size: 20px; }
+
+.eyebrow,
+.platform-label,
+.micro-label,
+.trust-mark span,
+.footer-status { font-size: 12px; }
+
+.hero h1 { font-size: clamp(42px, 4vw, 48px); }
+
+.hero-description,
+.section-intro > p:last-child,
+.feature-card p,
+.step-card p,
+.checker-intro > p:not(.eyebrow),
+.trust-copy > p:not(.eyebrow),
+.footer-brand-col > p,
+.footer-note > p {
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.hero-note,
+.text-link,
+.footer-links a,
+.footer-bottom,
+.footer-bottom a,
+.floating-note strong,
+.floating-note small,
+.backend-status-copy strong,
+.backend-status-copy small,
+.demo-disclaimer p,
+.demo-disclaimer strong,
+.picture-upload p,
+.picture-status,
+.picture-results p,
+.picture-category,
+.analysis-status,
+.input-help,
+.form-error,
+.score-summary > p,
+.results-summary,
+.comparison-scope,
+.result-block ul,
+.indicator-heading,
+.indicator-points,
+.indicator-item p,
+.empty-indicators,
+.results-footnote {
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.section-intro h2,
+.trust-copy h2,
+.checker-intro h2 { font-size: clamp(26px, 3vw, 30px); }
+
+.feature-card h3,
+.step-card h3,
+.picture-upload label,
+.account-group legend,
+.result-block h4,
+.footer-links h2 { font-size: 18px; }
+
+.account-group label,
+.account-group legend span,
+.account-group label span,
+.checker-panel label,
+.picture-upload p,
+.backend-status-copy strong,
+.demo-disclaimer strong,
+.micro-label,
+.picture-category { font-size: 12px; }
+
+.account-group input,
+.account-group textarea,
+.input-wrap input,
+.picture-upload input {
+    min-height: 46px;
+    font-size: 16px;
+}
+
+.account-group textarea { min-height: 90px; }
+
+.picture-preview,
+.picture-score span,
+.picture-status,
+.analysis-status,
+.score-reading,
+.risk-badge { font-size: 14px; }
+
+.picture-results h3,
+.results-top h3 { font-size: 20px; }
+
+.score-reading strong { font-size: 32px; }
+.picture-score strong { font-size: 40px; }
+
+@media (max-width: 900px) {
+    .hero h1 { font-size: clamp(42px, 6vw, 46px); }
+    .primary-navigation { gap: 16px; }
+    .primary-navigation a { font-size: 14px; }
+}
+
+@media (max-width: 680px) {
+    body { font-size: 16px; }
+    .hero h1 { font-size: 38px; }
+    .section-intro h2,
+    .trust-copy h2,
+    .checker-intro h2 { font-size: 27px; }
+    .hero-description,
+    .section-intro > p:last-child,
+    .feature-card p,
+    .step-card p,
+    .checker-intro > p:not(.eyebrow),
+    .trust-copy > p:not(.eyebrow),
+    .footer-brand-col > p,
+    .footer-note > p { font-size: 16px; }
+    .primary-navigation a,
+    .button,
+    .button-primary,
+    .button-secondary,
+    .submit-button,
+    .picture-submit,
+    .account-group input,
+    .account-group textarea,
+    .input-wrap input,
+    .picture-upload input { font-size: 16px; }
+    .hero-note,
+    .text-link,
+    .footer-links a,
+    .footer-bottom,
+    .footer-bottom a { font-size: 12px; }
 }
