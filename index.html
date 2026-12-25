@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SocialGuard helps you make more informed decisions about online identity, suspicious profiles, and privacy risks.">
+    <meta name="theme-color" content="#ffffff">
+    <title>SocialGuard | Digital Identity Protection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="#home" aria-label="SocialGuard home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 36" fill="none"><path d="M16 2.5 28 7v9.2c0 8.2-5 13.7-12 17.3C9 29.9 4 24.4 4 16.2V7l12-4.5Z" fill="currentColor"/><path d="m10.5 17.5 3.7 3.7 7.7-8" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="brand-name">Social<span>Guard</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span><span></span>
+            </button>
+
+            <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#about">About Us</a>
+                <a href="#picture-detector">Picture Check</a>
+                <a class="nav-cta" href="#checker">Check a Profile <span aria-hidden="true">&#8594;</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section-wrap" id="home">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="eyebrow-line"></span> DIGITAL IDENTITY PROTECTION</p>
+                <h1>Your Digital Identity Deserves <span>Better Protection.</span></h1>
+                <p class="hero-description">A clearer way to think about the profiles you trust. SocialGuard helps you review identity signals, spot questions worth asking, and make more informed choices online.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#checker">Check a Profile <span aria-hidden="true">&#8594;</span></a>
+                    <a class="button button-secondary" href="#features">Explore Features <span class="play-icon" aria-hidden="true">&#8594;</span></a>
+                </div>
+                <div class="hero-note"><span class="note-check" aria-hidden="true">&#10003;</span> A privacy-first awareness tool, built for better decisions.</div>
+            </div>
+
+            <div class="dashboard-wrap reveal" aria-label="Illustrative profile security dashboard preview">
+                <div class="dashboard-orbit orbit-one"></div>
+                <div class="dashboard-orbit orbit-two"></div>
+                <div class="dashboard">
+                    <div class="dashboard-topbar">
+                        <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                        <span>IDENTITY REVIEW</span>
+                        <span class="dashboard-lock" aria-label="Illustration">&#9679;</span>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="profile-heading">
+                            <div class="avatar avatar-large" aria-hidden="true">AM</div>
+                            <div class="profile-title"><strong>Alex Morgan</strong><span>@alexmorgan</span></div>
+                            <span class="platform-label">SOCIAL PROFILE</span>
+                        </div>
+                        <div class="profile-meta"><span>Profile preview</span><span class="demo-chip">DEMO DATA</span></div>
+                        <div class="profile-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <div class="dashboard-divider"></div>
+                        <div class="assessment-head"><div><span class="micro-label">ASSESSMENT STATUS</span><strong>Review recommended</strong></div><span class="review-icon" aria-hidden="true">!</span></div>
+                        <div class="signal-row"><span class="signal-icon signal-blue" aria-hidden="true">&#10003;</span><span>Identity details</span><b>Needs a closer look</b></div>
+                        <div class="signal-row"><span class="signal-icon signal-amber" aria-hidden="true">!</span><span>Profile history</span><b>Not verified</b></div>
+                        <div class="dashboard-footer"><span class="tiny-shield" aria-hidden="true">&#9670;</span> Example interface · No live lookup</div>
+                    </div>
+                </div>
+                <div class="floating-note"><span class="floating-note-icon" aria-hidden="true">&#10003;</span><span><strong>Stay curious</strong><small>Verify before you trust</small></span></div>
+            </div>
+        </section>
+
+        <section class="features section-wrap" id="features">
+            <div class="section-intro reveal">
+                <p class="eyebrow">A MORE THOUGHTFUL FIRST LOOK</p>
+                <h2>Confidence starts with <span>good questions.</span></h2>
+                <p>Useful guidance for the moments when an online profile does not quite add up.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card reveal">
+                    <div class="feature-icon icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5M8 10.8h5.6M10.8 8v5.6"/></svg></div>
+                    <span class="card-index">01</span>
+                    <h3>Fake Profile Detection</h3>
+                    <p>Learn what to review when a profile may be impersonating someone or presenting inconsistent details.</p>
+                    <a href="#checker" class="text-link">Review a profile <span aria-hidden="true">&#8594;</span></a>
+                </article>
+                <article class="feature-card reveal">
+                    <div class="feature-icon icon-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 20 6v5.8c0 5.2-3.2 8.7-8 11.2-4.8-2.5-8-6-8-11.2V6l8-3Z"/><path d="M12 8v4.5M12 16h.01"/></svg></div>
+                    <span class="card-index">02</span>
+                    <h3>Hacked Account Alerts</h3>
+                    <p>Recognize account changes and unusual messages that are worth confirming through official channels.</p>
+                    <a href="#about" class="text-link">Know what to notice <span aria-hidden="true">&#8594;</span></a>
+                </article>
+                <article class="feature-card reveal">
+                    <div class="feature-icon icon-coral" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></div>
+                    <span class="card-index">03</span>
+                    <h3>Privacy Protection</h3>
+                    <p>Get practical reminders for limiting personal details and keeping your account recovery options current.</p>
+                    <a href="#about" class="text-link">Explore safer habits <span aria-hidden="true">&#8594;</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="workflow" id="how-it-works">
+            <div class="section-wrap workflow-inner">
+                <div class="section-intro reveal">
+                    <p class="eyebrow">SIMPLE BY DESIGN</p>
+                    <h2>A careful review, <span>step by step.</span></h2>
+                    <p>Use SocialGuard as a starting point for your own verification, not a substitute for it.</p>
+                </div>
+                <div class="steps-grid">
+                    <article class="step-card reveal"><span class="step-number">01</span><div class="step-line"></div><h3>Enter a profile</h3><p>Share a username or profile link you want to review.</p></article>
+                    <article class="step-card reveal"><span class="step-number">02</span><div class="step-line"></div><h3>Examine the signals</h3><p>Consider details and warning signs you can verify for yourself.</p></article>
+                    <article class="step-card reveal"><span class="step-number">03</span><div class="step-line"></div><h3>Choose your next step</h3><p>Use a practical checklist to decide what to verify or report.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="checker-section section-wrap" id="checker">
+            <div class="checker-intro reveal">
+                <p class="eyebrow">SOCIALGUARD PROFILE REVIEW</p>
+                <h2>Take a closer look.</h2>
+                <p>Compare details you have for a suspected account with the original account.</p>
+                <div class="backend-status" id="backend-status" data-state="checking" role="status" aria-live="polite">
+                    <span class="backend-status-dot" aria-hidden="true"></span>
+                    <span class="backend-status-copy"><strong id="backend-status-label">Checking connection</strong><small id="backend-status-detail">Contacting the SocialGuard API...</small></span>
+                </div>
+                <div class="demo-disclaimer"><span aria-hidden="true">i</span><p><strong>User-entered information only</strong>SocialGuard does not retrieve Instagram data, request passwords or login codes, or store submitted profile details.</p></div>
+            </div>
+            <div class="checker-panel reveal">
+                <form id="profile-form" class="analysis-form" novalidate>
+                    <div class="account-fields">
+                        <fieldset class="account-group">
+                            <legend>Suspected account</legend>
+                            <label for="suspected-username">Instagram username <span>Required</span></label>
+                            <input id="suspected-username" name="suspected_username" type="text" maxlength="31" autocomplete="off" placeholder="e.g. account.name" aria-describedby="form-help form-error" required>
+                            <label for="suspected-display-name">Display name <span>Optional</span></label>
+                            <input id="suspected-display-name" name="suspected_display_name" type="text" maxlength="30" autocomplete="off" placeholder="Name shown on the profile">
+                            <label for="suspected-bio">Bio <span>Optional</span></label>
+                            <textarea id="suspected-bio" name="suspected_bio" maxlength="150" rows="3" placeholder="Profile bio, up to 150 characters"></textarea>
+                        </fieldset>
+                        <fieldset class="account-group">
+                            <legend>Original account <span>Optional comparison</span></legend>
+                            <label for="original-username">Instagram username</label>
+                            <input id="original-username" name="original_username" type="text" maxlength="31" autocomplete="off" placeholder="e.g. original.name">
+                            <label for="original-display-name">Display name</label>
+                            <input id="original-display-name" name="original_display_name" type="text" maxlength="30" autocomplete="off" placeholder="Name shown on the profile">
+                            <label for="original-bio">Bio</label>
+                            <textarea id="original-bio" name="original_bio" maxlength="150" rows="3" placeholder="Profile bio, up to 150 characters"></textarea>
+                        </fieldset>
+                    </div>
+                    <p class="input-help" id="form-help">Only field pairs you provide are compared. Missing information adds no risk points.</p>
+                    <p class="form-error" id="form-error" role="alert" hidden></p>
+                    <button class="button button-primary submit-button" id="analyze-button" type="submit"><span id="analyze-button-label">Analyze Profile</span><span aria-hidden="true">&#8594;</span></button>
+                    <p class="analysis-status" id="analysis-status" role="status" aria-live="polite" hidden></p>
+                </form>
+                <section class="results-panel" id="results-panel" aria-live="polite" aria-labelledby="results-title" hidden>
+                    <div class="results-top"><div><span class="micro-label">HEURISTIC INDICATOR SCORE</span><h3 id="results-title">Assessment for <span id="result-profile"></span></h3></div><span class="risk-badge" id="risk-badge" data-risk="low"><i aria-hidden="true"></i><span id="risk-level">Low</span> risk</span></div>
+                    <div class="score-summary">
+                        <div class="score-reading"><strong id="risk-score">0</strong><span> / 100</span></div>
+                        <p>Indicator score, not probability of a fake account</p>
+                        <div class="score-track" id="score-track" role="meter" aria-label="Heuristic indicator score" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 out of 100"><span id="score-fill"></span></div>
+                    </div>
+                    <p class="results-summary" id="assessment-note"></p>
+                    <p class="comparison-scope" id="comparison-scope"></p>
+                    <div class="results-columns">
+                        <div class="result-block"><h4>Detected indicators and score contributions</h4><ul id="indicator-list"></ul><p class="empty-indicators" id="empty-indicators" hidden>No configured similarity indicators crossed their threshold in the information provided.</p></div>
+                        <div class="result-block recommendation-block"><h4>Practical safety recommendations</h4><ul id="recommendation-list"></ul></div>
+                    </div>
+                    <p class="results-footnote"><span aria-hidden="true">&#9670;</span> No Instagram data was fetched and no profile details were stored.</p>
+                </section>
+            </div>
+        </section>
+
+        <section class="picture-detector section-wrap" id="picture-detector">
+            <div class="section-intro picture-detector-intro reveal">
+                <p class="eyebrow">STAGE 3 · PROFILE PICTURE REVIEW</p>
+                <h2>Compare profile <span>picture similarity.</span></h2>
+                <p>Upload two pictures to review visual similarity. This is an image comparison tool, not identity or account verification.</p>
+            </div>
+            <div class="picture-detector-panel reveal">
+                <form id="picture-comparison-form" novalidate>
+                    <div class="picture-upload-grid">
+                        <div class="picture-upload">
+                            <label for="original-picture">Original account profile picture</label>
+                            <input id="original-picture" name="original_picture" type="file" accept="image/jpeg,image/png,image/webp">
+                            <div class="picture-preview" id="original-picture-preview">
+                                <span>Choose an original picture</span>
+                            </div>
+                            <p>JPEG, PNG, or WebP · max 10 MB · max 4096 × 4096</p>
+                        </div>
+                        <div class="picture-upload">
+                            <label for="suspected-picture">Suspected account profile picture</label>
+                            <input id="suspected-picture" name="suspected_picture" type="file" accept="image/jpeg,image/png,image/webp">
+                            <div class="picture-preview" id="suspected-picture-preview">
+                                <span>Choose a suspected picture</span>
+                            </div>
+                            <p>JPEG, PNG, or WebP · max 10 MB · max 4096 × 4096</p>
+                        </div>
+                    </div>
+                    <p class="form-error" id="picture-form-error" role="alert" hidden></p>
+                    <button class="button button-primary picture-submit" id="picture-compare-button" type="submit">
+                        <span id="picture-compare-label">Compare pictures</span><span aria-hidden="true">&#8594;</span>
+                    </button>
+                    <p class="picture-status" id="picture-status" role="status" aria-live="polite" hidden></p>
+                </form>
+                <section class="picture-results" id="picture-results" aria-live="polite" hidden>
+                    <div class="picture-results-head">
+                        <div>
+                            <span class="micro-label">PERCEPTUAL IMAGE COMPARISON</span>
+                            <h3 id="picture-classification"></h3>
+                        </div>
+                        <span class="picture-category" id="picture-category"></span>
+                    </div>
+                    <div class="picture-score">
+                        <strong id="picture-score">0</strong><span>/100 similarity</span>
+                    </div>
+                    <div class="picture-score-track"><span id="picture-score-fill"></span></div>
+                    <p id="picture-explanation"></p>
+                    <p class="picture-distance" id="picture-distance"></p>
+                    <p class="picture-caveat" id="picture-caveat"></p>
+                </section>
+            </div>
+        </section>
+
+        <section class="trust-section" id="about">
+            <div class="section-wrap trust-inner">
+                <div class="trust-mark reveal" aria-hidden="true"><svg viewBox="0 0 100 112" fill="none"><path d="M50 4 91 19v31c0 27-17 45-41 58C26 95 9 77 9 50V19L50 4Z"/><path d="m32 54 12 12 25-27"/></svg><span>THINK BEFORE YOU TRUST</span></div>
+                <div class="trust-copy reveal">
+                    <p class="eyebrow">AWARENESS OVER ASSURANCE</p>
+                    <h2>Better awareness.<br><span>More informed choices.</span></h2>
+                    <p>Impersonation, unexpected account changes, and overshared personal details can all deserve a closer look. SocialGuard brings practical prompts together so you can pause, verify through trusted sources, and act with care.</p>
+                    <p class="trust-caveat">No tool can confirm an account's safety from a username alone. SocialGuard is a learning prototype and does not provide monitoring, platform integrations, or guaranteed threat detection.</p>
+                    <a class="text-link" href="#checker">Try the demo review <span aria-hidden="true">&#8594;</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main section-wrap">
+            <div class="footer-brand-col"><a class="brand brand-footer" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 36" fill="none"><path d="M16 2.5 28 7v9.2c0 8.2-5 13.7-12 17.3C9 29.9 4 24.4 4 16.2V7l12-4.5Z" fill="currentColor"/><path d="m10.5 17.5 3.7 3.7 7.7-8" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-name">Social<span>Guard</span></span></a><p>Thoughtful tools for a more informed digital life.</p></div>
+            <div class="footer-links"><h2>Explore</h2><a href="#features">Features</a><a href="#how-it-works">How It Works</a><a href="#about">About Us</a><a href="#checker">Profile Demo</a></div>
+            <div class="footer-note"><span class="footer-status"><i></i> EDUCATIONAL PROTOTYPE</span><p>SocialGuard offers general awareness guidance. Always verify concerns with the relevant platform.</p></div>
+        </div>
+        <div class="footer-bottom section-wrap"><span>&copy; 2026 SocialGuard. College project.</span><a href="#home">Back to top <span aria-hidden="true">&#8593;</span></a></div>
+    </footer>
+</body>
+</html>
