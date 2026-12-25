@@ -21,7 +21,7 @@ const primaryNavigation = document.querySelector("#primary-navigation");
 const backendStatus = document.querySelector("#backend-status");
 const backendStatusLabel = document.querySelector("#backend-status-label");
 const backendStatusDetail = document.querySelector("#backend-status-detail");
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://socialguard-kras.onrender.com";
 const USERNAME_PATTERN = /^[A-Za-z0-9._]{1,30}$/;
 
 async function apiRequest(path, options = {}) {
